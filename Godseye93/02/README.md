@@ -1,4 +1,4 @@
-# [Programmers] 두 정수 사이의 합
+# [Programmers] 문자열을 정수로 바꾸기
 
 ## ⏰  **time**
 
