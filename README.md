@@ -52,7 +52,8 @@
 - 제 39회 [26.11.06 - 26.11.12] (완료)
 - 제 40회 [26.11.13 - 26.11.19] (완료)
 - 제 41회 [26.11.20 - 26.11.26] (완료) 
-- **제 42회 [26.11.27 - 26.12.03] (진행 중)** 
+- 제 42회 [26.11.27 - 26.12.03] (완료)
+- **제 43회 [26.12.04 - 26.12.10] (진행 중)** 
 
 <br>
 
@@ -63,7 +64,7 @@
 | [YeahLim](https://github.com/YeahLim)           | c++, java로 각각 풀기 1문제 |
 | [Godseye93](https://github.com/Godseye93)       | 프로그래머스 2문제              |
 | [KwonJongryul](https://github.com/KwonJongryul) | 🎌                      |
-| [JeongEon](https://github.com/JeongEon8)        | 12월 3일에 만나요~         |
+| [JeongEon](https://github.com/JeongEon8)        | 백준 실버 1문제         |
 | [JinWoo](https://github.com/rttitity)           | 💻                  |
 | [SuHyun](https://github.com/khnemu11)           | 프로그래머스 1문제                  |
 | [Yoojong](https://github.com/YoojongChoi)       | 🎓️                     |
